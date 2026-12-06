@@ -1,0 +1,828 @@
+anio,grupo_edad,es_independiente,company_size,objetivo,family_history,tech_company,tech_role,mental_health_benefits,employer_mh_importance
+2019,25-34,0,26-100,0,No,Yes,Yes,I don't know,5.0
+2019,45-54,0,26-100,0,Yes,Yes,Yes,Yes,7.0
+2019,25-34,0,26-100,0,I don't know,Yes,Yes,I don't know,4.0
+2019,35-44,0,100-500,0,Yes,Yes,Yes,I don't know,3.0
+2019,45-54,0,26-100,0,No,Yes,Yes,I don't know,4.0
+2019,35-44,0,100-500,1,Yes,Yes,No,Yes,5.0
+2019,35-44,0,26-100,1,Yes,Yes,Yes,Yes,5.0
+2019,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,45-54,0,26-100,0,No,Yes,Yes,Yes,7.0
+2019,45-54,0,6-25,1,I don't know,Yes,Yes,I don't know,8.0
+2019,35-44,0,100-500,1,No,Yes,Yes,Yes,5.0
+2019,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,25-34,0,Más de 1000,1,Yes,Yes,Yes,I don't know,7.0
+2019,35-44,0,500-1000,1,Yes,Yes,Yes,Yes,5.0
+2019,25-34,0,100-500,1,No,Yes,Yes,Yes,7.0
+2019,35-44,0,100-500,0,No,No,Yes,Yes,2.0
+2019,35-44,0,100-500,1,Yes,Yes,Yes,Yes,9.0
+2019,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2019,25-34,0,100-500,0,Yes,Yes,Yes,Yes,6.0
+2019,35-44,0,Más de 1000,1,I don't know,Yes,Yes,Yes,6.0
+2019,35-44,0,6-25,0,I don't know,Yes,Yes,I don't know,7.0
+2019,35-44,0,100-500,1,Yes,Yes,No,Yes,10.0
+2019,35-44,0,500-1000,1,I don't know,Yes,Yes,I don't know,5.0
+2019,45-54,0,100-500,1,Yes,Yes,Yes,Yes,3.0
+2019,25-34,0,6-25,1,Yes,Yes,Yes,I don't know,1.0
+2019,35-44,0,500-1000,1,Yes,Yes,Yes,I don't know,9.0
+2019,45-54,0,100-500,1,Yes,No,Yes,I don't know,0.0
+2019,25-34,0,6-25,0,No,Yes,Yes,I don't know,6.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,Yes,7.0
+2019,18-24,0,100-500,1,I don't know,Yes,Yes,Yes,7.0
+2019,25-34,0,100-500,0,Yes,Yes,Yes,Yes,5.0
+2019,35-44,0,100-500,1,No,No,Yes,Yes,7.0
+2019,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,25-34,0,100-500,0,No,No,Yes,Not eligible for coverage / NA,6.0
+2019,18-24,0,500-1000,1,I don't know,No,Yes,Yes,7.0
+2019,25-34,0,Más de 1000,0,I don't know,No,Yes,I don't know,4.0
+2019,25-34,0,6-25,0,Yes,Yes,Yes,I don't know,5.0
+2019,25-34,0,100-500,1,I don't know,Yes,Yes,Yes,7.0
+2019,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,55+,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2019,45-54,0,Más de 1000,0,No,No,Yes,Yes,6.0
+2019,35-44,0,100-500,1,Yes,Yes,Yes,Yes,6.0
+2019,35-44,0,26-100,0,No,Yes,Yes,I don't know,0.0
+2019,25-34,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2019,45-54,0,1-5,0,No,Yes,Yes,Yes,7.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,I don't know,3.0
+2019,35-44,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2019,45-54,0,6-25,1,No,No,Yes,Yes,10.0
+2019,25-34,0,Más de 1000,0,I don't know,No,Yes,Yes,9.0
+2019,45-54,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2019,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,55+,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2019,35-44,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2019,35-44,0,26-100,0,I don't know,Yes,Yes,Yes,2.0
+2019,45-54,0,Más de 1000,1,No,No,Yes,I don't know,7.0
+2019,55+,0,6-25,0,I don't know,Yes,Yes,No,3.0
+2019,25-34,0,6-25,1,Yes,Yes,Yes,I don't know,3.0
+2019,35-44,0,500-1000,1,Yes,No,Yes,Yes,1.0
+2019,55+,0,Más de 1000,0,Yes,No,Yes,Yes,7.0
+2019,25-34,0,100-500,0,No,No,Yes,Yes,5.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,No,2.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,0.0
+2019,25-34,0,26-100,0,Yes,Yes,Yes,I don't know,3.0
+2019,25-34,0,26-100,1,Yes,Yes,Yes,I don't know,2.0
+2019,35-44,0,26-100,0,No,Yes,Yes,I don't know,5.0
+2019,18-24,0,6-25,0,I don't know,Yes,Yes,No,0.0
+2019,45-54,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2019,55+,0,Más de 1000,1,I don't know,Yes,Yes,Yes,4.0
+2019,25-34,0,26-100,1,No,Yes,Yes,Yes,6.0
+2019,25-34,0,500-1000,1,I don't know,Yes,Yes,Yes,5.0
+2019,25-34,0,500-1000,1,Yes,Yes,Yes,Yes,5.0
+2019,25-34,0,500-1000,0,Yes,Yes,Yes,Yes,9.0
+2019,25-34,0,100-500,0,I don't know,Yes,Yes,Yes,7.0
+2019,35-44,0,100-500,1,Yes,Yes,Yes,No,7.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,No,5.0
+2019,25-34,0,1-5,0,No,Yes,Yes,No,8.0
+2019,25-34,0,500-1000,1,Yes,Yes,Yes,No,3.0
+2019,35-44,0,100-500,1,No,Yes,Yes,No,3.0
+2019,25-34,0,500-1000,0,I don't know,Yes,Yes,Not eligible for coverage / NA,5.0
+2019,25-34,0,100-500,0,Yes,Yes,Yes,I don't know,8.0
+2019,45-54,0,Más de 1000,0,Yes,No,Yes,Yes,7.0
+2019,18-24,0,100-500,1,Yes,No,Yes,Yes,4.0
+2019,35-44,0,100-500,1,No,Yes,Yes,Yes,3.0
+2019,25-34,0,100-500,0,I don't know,Yes,Yes,I don't know,5.0
+2019,25-34,0,500-1000,0,No,Yes,Yes,Yes,7.0
+2019,25-34,0,100-500,0,No,Yes,Yes,I don't know,5.0
+2019,35-44,0,500-1000,1,Yes,Yes,Yes,Yes,4.0
+2019,18-24,0,100-500,0,I don't know,Yes,Yes,Yes,8.0
+2019,25-34,0,6-25,1,Yes,Yes,Yes,Yes,5.0
+2019,25-34,0,26-100,1,I don't know,No,Yes,No,3.0
+2019,35-44,0,100-500,1,I don't know,Yes,Yes,I don't know,5.0
+2019,25-34,0,Más de 1000,1,I don't know,No,Yes,Yes,5.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,Yes,7.0
+2019,35-44,0,26-100,1,I don't know,Yes,Yes,Yes,7.0
+2019,35-44,0,Más de 1000,0,I don't know,Yes,Yes,Yes,8.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,Yes,4.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,No,3.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,Yes,8.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,Not eligible for coverage / NA,7.0
+2019,35-44,0,Más de 1000,0,Yes,Yes,Yes,Yes,1.0
+2019,25-34,0,100-500,0,No,Yes,Yes,I don't know,10.0
+2019,25-34,0,26-100,1,Yes,Yes,Yes,I don't know,5.0
+2019,45-54,0,26-100,1,Yes,Yes,Yes,I don't know,0.0
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,7.0
+2019,45-54,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,25-34,0,100-500,0,I don't know,Yes,Yes,Yes,5.0
+2019,35-44,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2019,35-44,0,100-500,1,I don't know,Yes,Yes,I don't know,2.0
+2019,25-34,0,26-100,0,Yes,No,Yes,Yes,5.0
+2019,35-44,0,6-25,1,I don't know,Yes,Yes,Yes,8.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,I don't know,3.0
+2019,25-34,0,100-500,0,No,Yes,Yes,I don't know,5.0
+2019,18-24,0,1-5,1,Yes,Yes,Yes,Yes,8.0
+2019,18-24,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,,0,500-1000,0,No,No,Yes,I don't know,6.0
+2019,35-44,0,26-100,0,No,Yes,Yes,I don't know,7.0
+2019,25-34,0,6-25,1,I don't know,Yes,Yes,I don't know,5.0
+2019,25-34,0,26-100,1,Yes,Yes,No,Yes,1.0
+2019,35-44,0,26-100,1,Yes,Yes,Yes,Yes,6.0
+2019,25-34,0,6-25,1,Yes,No,Yes,Yes,7.0
+2019,35-44,0,26-100,1,No,No,Yes,Yes,0.0
+2019,25-34,0,Más de 1000,1,No,Yes,Yes,Yes,5.0
+2019,25-34,0,Más de 1000,0,No,No,No,Not eligible for coverage / NA,1.0
+2019,25-34,0,Más de 1000,1,Yes,Yes,No,Yes,3.0
+2019,18-24,0,Más de 1000,1,Yes,No,Yes,Yes,5.0
+2019,25-34,0,Más de 1000,0,I don't know,Yes,Yes,I don't know,3.0
+2019,25-34,0,Más de 1000,1,Yes,No,No,Yes,9.0
+2019,45-54,0,500-1000,1,Yes,No,Yes,Yes,4.0
+2019,35-44,0,Más de 1000,1,I don't know,No,Yes,Yes,2.0
+2019,25-34,0,26-100,0,No,Yes,Yes,No,0.0
+2019,35-44,0,Más de 1000,0,I don't know,No,Yes,I don't know,7.0
+2019,35-44,0,Más de 1000,0,Yes,Yes,Yes,Yes,5.0
+2019,35-44,0,6-25,1,I don't know,Yes,Yes,Yes,5.0
+2019,35-44,0,26-100,1,I don't know,No,Yes,Yes,5.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,6.0
+2019,35-44,0,100-500,1,Yes,Yes,Yes,Yes,5.0
+2019,25-34,0,100-500,0,I don't know,Yes,Yes,No,2.0
+2019,25-34,0,Más de 1000,0,No,No,Yes,Not eligible for coverage / NA,7.0
+2019,35-44,0,Más de 1000,1,No,Yes,Yes,No,1.0
+2019,35-44,0,Más de 1000,0,I don't know,Yes,Yes,I don't know,5.0
+2019,35-44,0,Más de 1000,1,No,No,Yes,Yes,1.0
+2019,45-54,0,100-500,1,Yes,No,Yes,Yes,5.0
+2019,35-44,0,100-500,1,Yes,Yes,Yes,Yes,9.0
+2019,25-34,0,Más de 1000,1,I don't know,No,No,Yes,8.0
+2019,35-44,0,100-500,0,I don't know,No,Yes,I don't know,0.0
+2019,45-54,0,Más de 1000,1,I don't know,No,Yes,Yes,0.0
+2019,18-24,0,Más de 1000,0,No,No,Yes,I don't know,8.0
+2019,35-44,0,100-500,1,I don't know,Yes,Yes,Yes,8.0
+2019,45-54,0,Más de 1000,0,No,Yes,Yes,Yes,4.0
+2019,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,35-44,0,100-500,0,Yes,Yes,Yes,I don't know,6.0
+2019,25-34,0,100-500,1,No,Yes,Yes,Yes,8.0
+2019,25-34,0,26-100,1,Yes,Yes,Yes,Yes,5.0
+2019,45-54,0,Más de 1000,0,No,No,Yes,Yes,7.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,I don't know,3.0
+2019,45-54,0,Más de 1000,1,Yes,Yes,Yes,Yes,4.0
+2019,18-24,0,Más de 1000,1,I don't know,No,No,I don't know,5.0
+2019,18-24,0,Más de 1000,1,I don't know,No,Yes,Yes,6.0
+2019,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,45-54,0,1-5,1,Yes,Yes,Yes,No,10.0
+2019,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,45-54,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2019,25-34,0,26-100,1,Yes,Yes,Yes,Yes,7.0
+2019,35-44,0,26-100,0,I don't know,Yes,Yes,I don't know,3.0
+2019,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,25-34,0,26-100,1,Yes,Yes,Yes,Yes,2.0
+2019,18-24,0,Más de 1000,1,Yes,Yes,Yes,Yes,4.0
+2019,25-34,0,1-5,1,Yes,Yes,Yes,Yes,8.0
+2019,25-34,0,Más de 1000,1,I don't know,Yes,Yes,I don't know,4.0
+2019,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,35-44,0,100-500,1,Yes,Yes,Yes,Yes,5.0
+2019,25-34,0,26-100,0,No,Yes,Yes,I don't know,5.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,Yes,5.0
+2019,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2019,45-54,0,100-500,1,Yes,Yes,Yes,Yes,5.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,Yes,8.0
+2019,18-24,0,Más de 1000,0,No,No,Yes,Yes,8.0
+2019,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2019,35-44,0,100-500,0,Yes,No,Yes,I don't know,1.0
+2019,45-54,0,100-500,1,No,No,Yes,Not eligible for coverage / NA,2.0
+2019,45-54,0,Más de 1000,0,Yes,Yes,Yes,Yes,8.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,8.0
+2019,25-34,0,6-25,1,I don't know,Yes,Yes,Not eligible for coverage / NA,8.0
+2019,55+,0,1-5,0,No,Yes,Yes,Yes,8.0
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,No,5.0
+2019,25-34,0,100-500,1,I don't know,Yes,Yes,I don't know,10.0
+2019,35-44,0,100-500,1,Yes,Yes,Yes,No,3.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,No,5.0
+2019,25-34,0,Más de 1000,0,Yes,No,Yes,I don't know,4.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,4.0
+2019,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,3.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,I don't know,6.0
+2019,35-44,0,Más de 1000,0,I don't know,No,Yes,Yes,6.0
+2019,25-34,0,Más de 1000,1,Yes,Yes,Yes,I don't know,6.0
+2019,25-34,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,35-44,0,Más de 1000,0,No,No,Yes,Yes,8.0
+2019,35-44,0,6-25,1,Yes,Yes,Yes,Yes,3.0
+2019,25-34,0,100-500,0,No,Yes,Yes,I don't know,0.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,2.0
+2019,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,7.0
+2019,25-34,0,6-25,1,I don't know,Yes,Yes,Yes,10.0
+2019,25-34,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,25-34,0,100-500,1,Yes,Yes,No,Yes,1.0
+2019,35-44,0,Más de 1000,1,Yes,Yes,No,Yes,3.0
+2019,35-44,0,100-500,1,I don't know,No,Yes,No,5.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,10.0
+2019,25-34,0,100-500,1,No,Yes,Yes,Yes,10.0
+2019,35-44,0,6-25,0,No,Yes,Yes,Yes,8.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,Yes,5.0
+2019,25-34,0,6-25,1,Yes,Yes,Yes,Not eligible for coverage / NA,6.0
+2019,45-54,0,Más de 1000,1,I don't know,No,Yes,No,0.0
+2019,35-44,0,Más de 1000,1,I don't know,No,Yes,Yes,7.0
+2019,25-34,0,26-100,0,No,Yes,Yes,I don't know,10.0
+2019,55+,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2019,35-44,0,100-500,1,Yes,Yes,Yes,Yes,7.0
+2019,18-24,0,100-500,1,I don't know,Yes,Yes,Not eligible for coverage / NA,5.0
+2019,35-44,0,6-25,1,Yes,No,Yes,Not eligible for coverage / NA,3.0
+2019,35-44,0,26-100,1,Yes,Yes,Yes,Yes,0.0
+2019,18-24,0,100-500,0,No,Yes,Yes,I don't know,10.0
+2019,25-34,0,Más de 1000,1,Yes,No,No,Yes,1.0
+2019,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,25-34,0,Más de 1000,0,No,No,No,Yes,6.0
+2019,35-44,0,500-1000,1,No,Yes,Yes,I don't know,4.0
+2019,35-44,0,26-100,1,No,Yes,Yes,Yes,6.0
+2019,35-44,0,500-1000,0,No,Yes,No,I don't know,0.0
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,Not eligible for coverage / NA,5.0
+2019,35-44,0,100-500,0,I don't know,Yes,Yes,No,6.0
+2019,45-54,0,500-1000,1,Yes,Yes,Yes,I don't know,6.0
+2019,35-44,0,100-500,0,No,No,No,I don't know,5.0
+2019,55+,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2019,45-54,0,Más de 1000,1,Yes,No,Yes,Yes,8.0
+2019,35-44,0,6-25,0,I don't know,Yes,Yes,Yes,7.0
+2019,25-34,0,6-25,1,Yes,Yes,No,Yes,10.0
+2019,18-24,0,6-25,0,Yes,Yes,Yes,Yes,5.0
+2019,25-34,0,6-25,1,Yes,Yes,Yes,Yes,10.0
+2019,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,2.0
+2019,25-34,0,100-500,0,No,Yes,Yes,Not eligible for coverage / NA,2.0
+2019,45-54,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,35-44,0,100-500,0,No,Yes,Yes,No,0.0
+2019,18-24,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2019,25-34,0,500-1000,0,No,Yes,Yes,No,1.0
+2019,25-34,0,Más de 1000,0,Yes,No,No,I don't know,8.0
+2019,25-34,0,Más de 1000,1,I don't know,Yes,No,Yes,8.0
+2019,18-24,0,Más de 1000,0,I don't know,No,Yes,I don't know,3.0
+2019,25-34,0,Más de 1000,1,Yes,Yes,Yes,Not eligible for coverage / NA,5.0
+2019,45-54,0,500-1000,1,I don't know,No,Yes,I don't know,5.0
+2019,35-44,0,Más de 1000,1,No,Yes,Yes,Yes,7.0
+2019,18-24,0,6-25,0,Yes,Yes,Yes,I don't know,6.0
+2019,35-44,0,500-1000,1,Yes,Yes,Yes,Yes,7.0
+2019,45-54,0,Más de 1000,1,Yes,No,Yes,I don't know,2.0
+2019,45-54,0,Más de 1000,1,I don't know,Yes,Yes,Yes,5.0
+2019,45-54,0,100-500,1,I don't know,No,Yes,Not eligible for coverage / NA,1.0
+2019,35-44,0,100-500,0,No,No,Yes,No,2.0
+2019,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2019,35-44,0,500-1000,0,No,Yes,Yes,Yes,9.0
+2019,35-44,0,Más de 1000,0,Yes,No,Yes,Yes,5.0
+2019,25-34,0,100-500,0,No,Yes,Yes,I don't know,4.0
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,9.0
+2019,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2019,35-44,0,6-25,0,Yes,Yes,Yes,Not eligible for coverage / NA,6.0
+2019,25-34,0,26-100,0,No,Yes,Yes,I don't know,6.0
+2019,45-54,0,6-25,1,I don't know,Yes,No,Yes,8.0
+2019,18-24,0,Más de 1000,1,No,No,Yes,Yes,5.0
+2019,35-44,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2019,25-34,0,500-1000,1,No,No,Yes,Yes,2.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,6.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,I don't know,4.0
+2019,18-24,0,100-500,0,No,No,Yes,Not eligible for coverage / NA,3.0
+2019,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,4.0
+2019,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2019,25-34,0,26-100,1,No,Yes,Yes,Yes,3.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,No,6.0
+2019,25-34,0,Más de 1000,0,No,No,Yes,I don't know,6.0
+2019,18-24,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2019,25-34,0,500-1000,1,I don't know,Yes,Yes,Yes,3.0
+2019,25-34,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2019,25-34,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2019,35-44,0,Más de 1000,1,I don't know,Yes,Yes,No,1.0
+2019,25-34,0,6-25,1,Yes,No,No,No,2.0
+2019,25-34,0,500-1000,1,I don't know,Yes,Yes,Yes,2.0
+2019,45-54,0,26-100,1,Yes,Yes,Yes,Yes,5.0
+2019,25-34,0,26-100,1,I don't know,Yes,Yes,I don't know,3.0
+2019,25-34,0,100-500,1,No,Yes,Yes,I don't know,3.0
+2019,45-54,0,100-500,1,Yes,No,Yes,Not eligible for coverage / NA,5.0
+2019,35-44,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2019,18-24,0,6-25,1,I don't know,Yes,Yes,No,2.0
+2019,25-34,0,Más de 1000,0,I don't know,Yes,Yes,I don't know,2.0
+2019,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,3.0
+2019,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2019,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,45-54,0,500-1000,1,Yes,No,Yes,I don't know,5.0
+2019,55+,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,25-34,0,500-1000,1,Yes,No,Yes,Yes,7.0
+2019,45-54,0,26-100,0,Yes,Yes,Yes,I don't know,2.0
+2019,25-34,0,100-500,1,I don't know,Yes,Yes,Yes,5.0
+2019,25-34,0,6-25,1,No,Yes,Yes,No,2.0
+2019,45-54,0,6-25,0,No,No,Yes,No,2.0
+2019,35-44,0,26-100,0,No,Yes,Yes,Yes,8.0
+2019,35-44,0,100-500,1,I don't know,Yes,Yes,Yes,7.0
+2019,25-34,0,26-100,1,I don't know,Yes,Yes,I don't know,5.0
+2019,35-44,0,Más de 1000,1,Yes,Yes,Yes,I don't know,5.0
+2019,25-34,0,Más de 1000,1,No,No,Yes,Yes,0.0
+2019,25-34,0,26-100,1,I don't know,Yes,Yes,I don't know,5.0
+2019,25-34,0,100-500,0,No,No,Yes,I don't know,0.0
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,1.0
+2019,25-34,0,100-500,1,Yes,Yes,Yes,Yes,7.0
+2019,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,55+,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2019,35-44,0,26-100,1,Yes,Yes,Yes,I don't know,0.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,Yes,5.0
+2019,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,8.0
+2019,18-24,0,100-500,1,Yes,Yes,Yes,I don't know,8.0
+2019,25-34,0,26-100,0,Yes,Yes,No,Yes,3.0
+2019,45-54,0,100-500,1,No,Yes,Yes,Yes,8.0
+2019,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2019,35-44,0,Más de 1000,0,No,Yes,Yes,I don't know,4.0
+2019,25-34,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2019,35-44,0,1-5,1,No,Yes,No,Yes,3.0
+2019,25-34,0,Más de 1000,0,Yes,No,Yes,Yes,5.0
+2019,25-34,0,6-25,1,Yes,Yes,Yes,No,3.0
+2019,45-54,0,Más de 1000,1,I don't know,Yes,Yes,I don't know,6.0
+2019,18-24,0,26-100,1,I don't know,Yes,Yes,Yes,5.0
+2019,35-44,0,Más de 1000,1,No,Yes,Yes,Yes,7.0
+2019,35-44,0,100-500,1,I don't know,Yes,Yes,Yes,5.0
+2019,35-44,0,Más de 1000,0,I don't know,Yes,Yes,I don't know,3.0
+2019,45-54,0,Más de 1000,1,No,Yes,Yes,I don't know,0.0
+2019,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2019,18-24,0,26-100,1,Yes,No,Yes,Not eligible for coverage / NA,0.0
+2019,35-44,0,Más de 1000,1,Yes,No,Yes,Yes,3.0
+2019,35-44,0,6-25,1,Yes,Yes,Yes,Yes,9.0
+2019,35-44,0,100-500,0,No,Yes,Yes,No,0.0
+2019,35-44,0,Más de 1000,1,I don't know,Yes,Yes,I don't know,0.0
+2019,45-54,0,Más de 1000,1,Yes,No,Yes,Yes,8.0
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,1.0
+2019,55+,0,Más de 1000,0,Yes,Yes,Yes,Yes,2.0
+2019,25-34,0,500-1000,1,Yes,Yes,No,I don't know,5.0
+2019,45-54,0,Más de 1000,1,No,Yes,Yes,Yes,9.0
+2019,45-54,0,Más de 1000,0,Yes,No,Yes,I don't know,5.0
+2019,18-24,0,Más de 1000,0,I don't know,No,Yes,Yes,1.0
+2019,18-24,0,100-500,1,Yes,No,Yes,No,6.0
+2019,25-34,0,26-100,1,Yes,Yes,Yes,No,4.0
+2019,25-34,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2019,35-44,0,100-500,1,Yes,Yes,Yes,Yes,2.0
+2019,25-34,0,26-100,1,Yes,Yes,Yes,Yes,7.0
+2019,25-34,0,6-25,0,No,Yes,Yes,No,5.0
+2019,25-34,0,Más de 1000,0,No,No,Yes,I don't know,5.0
+2019,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2019,25-34,0,Más de 1000,0,No,Yes,Yes,No,3.0
+2019,18-24,0,Más de 1000,1,Yes,Yes,Yes,Yes,3.0
+2020,45-54,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2020,18-24,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,45-54,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2020,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2020,25-34,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2020,,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2020,,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2020,18-24,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2020,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,45-54,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,35-44,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2020,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,25-34,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2020,18-24,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2020,18-24,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,45-54,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2020,55+,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2020,18-24,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2020,18-24,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2020,35-44,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2020,35-44,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2020,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2020,18-24,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2020,25-34,0,Más de 1000,0,Yes,No,Yes,Yes,4.0
+2020,25-34,0,500-1000,0,No,Yes,Yes,No,8.0
+2020,25-34,0,6-25,0,I don't know,Yes,Yes,I don't know,2.0
+2020,35-44,0,26-100,1,Yes,Yes,Yes,Yes,8.0
+2020,25-34,0,500-1000,1,No,Yes,Yes,No,6.0
+2020,35-44,0,Más de 1000,1,I don't know,Yes,Yes,Yes,8.0
+2020,45-54,0,Más de 1000,0,No,No,Yes,I don't know,0.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,9.0
+2020,18-24,0,26-100,0,I don't know,Yes,Yes,I don't know,5.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,4.0
+2020,35-44,0,Más de 1000,0,No,No,Yes,I don't know,9.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,Yes,5.0
+2020,35-44,0,Más de 1000,0,No,Yes,Yes,Yes,8.0
+2020,25-34,0,100-500,1,I don't know,No,Yes,No,4.0
+2020,25-34,0,Más de 1000,1,I don't know,Yes,Yes,Yes,7.0
+2020,25-34,0,26-100,0,No,Yes,Yes,No,3.0
+2020,18-24,0,26-100,1,I don't know,Yes,Yes,No,3.0
+2020,45-54,0,Más de 1000,0,No,Yes,Yes,Not eligible for coverage / NA,5.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,7.0
+2020,25-34,0,100-500,1,Yes,Yes,Yes,Yes,5.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,7.0
+2020,25-34,0,500-1000,1,Yes,Yes,Yes,I don't know,7.0
+2020,35-44,0,100-500,0,I don't know,Yes,Yes,No,6.0
+2020,18-24,0,500-1000,0,No,Yes,Yes,Yes,8.0
+2020,25-34,0,100-500,0,No,Yes,Yes,No,0.0
+2020,35-44,0,26-100,0,No,Yes,Yes,Yes,8.0
+2020,35-44,0,Más de 1000,0,No,No,No,No,3.0
+2020,25-34,0,6-25,1,Yes,Yes,Yes,Yes,4.0
+2020,25-34,0,100-500,0,I don't know,No,Yes,I don't know,9.0
+2020,18-24,0,Más de 1000,0,No,No,No,I don't know,3.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,No,4.0
+2020,55+,0,500-1000,1,No,No,Yes,Yes,5.0
+2020,35-44,0,100-500,0,No,No,Yes,I don't know,5.0
+2020,25-34,0,100-500,1,Yes,Yes,Yes,Not eligible for coverage / NA,2.0
+2020,25-34,0,100-500,0,Yes,Yes,Yes,I don't know,7.0
+2020,25-34,0,500-1000,1,Yes,No,Yes,Yes,7.0
+2020,18-24,0,26-100,1,No,No,No,I don't know,6.0
+2020,25-34,0,Más de 1000,1,No,Yes,Yes,Yes,6.0
+2020,25-34,0,6-25,1,Yes,Yes,Yes,No,0.0
+2020,35-44,0,6-25,1,I don't know,No,Yes,Yes,5.0
+2020,25-34,0,26-100,1,I don't know,Yes,Yes,Yes,5.0
+2020,35-44,0,100-500,1,I don't know,No,Yes,Yes,5.0
+2020,45-54,0,500-1000,0,No,Yes,Yes,Yes,3.0
+2020,25-34,0,26-100,1,Yes,No,Yes,I don't know,4.0
+2020,25-34,0,26-100,1,Yes,No,Yes,I don't know,5.0
+2020,35-44,0,Más de 1000,1,I don't know,Yes,Yes,Yes,5.0
+2020,35-44,0,6-25,0,No,Yes,Yes,I don't know,0.0
+2020,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,2.0
+2020,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,3.0
+2020,18-24,0,Más de 1000,0,I don't know,No,Yes,I don't know,5.0
+2020,35-44,0,100-500,1,Yes,Yes,Yes,I don't know,5.0
+2020,45-54,0,Más de 1000,0,No,Yes,Yes,Yes,9.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,6.0
+2020,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,7.0
+2020,35-44,0,100-500,0,No,No,No,No,5.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,No,3.0
+2020,25-34,0,26-100,0,No,Yes,Yes,I don't know,5.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,6.0
+2020,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,9.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,Yes,4.0
+2020,35-44,0,6-25,0,Yes,Yes,Yes,I don't know,2.0
+2020,35-44,0,26-100,0,Yes,Yes,Yes,Yes,7.0
+2020,25-34,0,500-1000,1,Yes,Yes,Yes,I don't know,4.0
+2020,35-44,0,Más de 1000,0,No,No,Yes,Yes,7.0
+2020,45-54,0,Más de 1000,1,I don't know,No,Yes,Yes,8.0
+2020,45-54,0,100-500,1,Yes,Yes,Yes,Yes,7.0
+2020,25-34,0,500-1000,0,No,No,Yes,I don't know,5.0
+2020,35-44,0,100-500,0,I don't know,Yes,Yes,No,2.0
+2020,18-24,0,100-500,0,No,No,Yes,I don't know,6.0
+2020,25-34,0,500-1000,0,Yes,Yes,Yes,I don't know,4.0
+2020,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,8.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,Yes,8.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,No,6.0
+2020,35-44,0,26-100,1,No,Yes,Yes,Yes,7.0
+2020,35-44,0,100-500,1,No,Yes,Yes,Not eligible for coverage / NA,5.0
+2020,35-44,0,Más de 1000,0,No,Yes,Yes,I don't know,5.0
+2020,25-34,0,500-1000,0,No,Yes,Yes,Yes,2.0
+2020,35-44,0,26-100,1,I don't know,Yes,Yes,Yes,8.0
+2020,18-24,0,6-25,1,No,Yes,Yes,I don't know,10.0
+2020,35-44,0,100-500,0,No,Yes,Yes,I don't know,0.0
+2020,18-24,0,26-100,0,No,Yes,Yes,No,2.0
+2020,18-24,0,Más de 1000,0,Yes,Yes,Yes,Yes,10.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,8.0
+2020,55+,0,26-100,1,I don't know,No,Yes,Yes,6.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,No,10.0
+2020,45-54,0,26-100,1,Yes,No,Yes,Yes,7.0
+2020,25-34,0,Más de 1000,1,No,Yes,Yes,I don't know,2.0
+2020,18-24,0,Más de 1000,0,No,Yes,Yes,Yes,4.0
+2020,25-34,0,500-1000,0,No,No,Yes,Yes,3.0
+2020,45-54,0,26-100,1,Yes,Yes,Yes,I don't know,5.0
+2020,55+,0,500-1000,0,No,No,Yes,I don't know,6.0
+2020,25-34,0,Más de 1000,1,Yes,Yes,Yes,Yes,7.0
+2020,25-34,0,Más de 1000,1,No,Yes,No,No,0.0
+2020,25-34,0,Más de 1000,0,Yes,No,Yes,I don't know,4.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,I don't know,6.0
+2020,45-54,0,500-1000,0,No,No,Yes,No,4.0
+2020,35-44,0,Más de 1000,1,Yes,Yes,Yes,No,3.0
+2020,25-34,0,26-100,1,I don't know,Yes,Yes,No,5.0
+2020,25-34,0,Más de 1000,1,Yes,No,No,I don't know,4.0
+2020,45-54,0,6-25,1,Yes,Yes,Yes,No,10.0
+2020,25-34,0,26-100,1,No,Yes,Yes,No,3.0
+2020,25-34,0,Más de 1000,1,No,No,No,Yes,6.0
+2020,45-54,0,6-25,1,No,Yes,Yes,No,5.0
+2020,18-24,0,100-500,0,I don't know,Yes,Yes,I don't know,10.0
+2020,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,5.0
+2020,25-34,0,100-500,0,I don't know,No,Yes,Yes,7.0
+2020,25-34,0,100-500,1,Yes,No,Yes,No,4.0
+2020,45-54,0,26-100,0,I don't know,Yes,Yes,Yes,5.0
+2020,18-24,0,Más de 1000,0,No,Yes,Yes,Yes,9.0
+2020,35-44,0,100-500,0,No,No,No,No,2.0
+2020,45-54,0,Más de 1000,0,No,Yes,Yes,I don't know,5.0
+2020,35-44,0,Más de 1000,0,Yes,Yes,Yes,Not eligible for coverage / NA,2.0
+2020,25-34,0,100-500,0,No,No,No,I don't know,5.0
+2020,18-24,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,7.0
+2020,25-34,0,6-25,0,I don't know,Yes,Yes,No,2.0
+2020,25-34,0,500-1000,0,No,Yes,Yes,No,2.0
+2020,25-34,0,Más de 1000,0,No,No,No,I don't know,7.0
+2020,25-34,0,Más de 1000,0,No,No,No,I don't know,5.0
+2020,35-44,0,500-1000,1,Yes,No,Yes,Yes,8.0
+2020,45-54,0,100-500,1,Yes,Yes,Yes,Yes,7.0
+2020,25-34,0,Más de 1000,1,No,Yes,Yes,Yes,3.0
+2020,18-24,0,Más de 1000,1,I don't know,Yes,Yes,No,4.0
+2020,35-44,0,26-100,0,No,No,No,I don't know,7.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,I don't know,5.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,5.0
+2020,55+,0,Más de 1000,0,No,No,Yes,Yes,8.0
+2020,25-34,0,Más de 1000,1,No,No,Yes,No,0.0
+2020,35-44,0,500-1000,1,No,Yes,Yes,I don't know,7.0
+2020,35-44,0,26-100,1,Yes,Yes,Yes,Not eligible for coverage / NA,8.0
+2020,35-44,0,Más de 1000,0,No,Yes,Yes,I don't know,5.0
+2020,25-34,0,Más de 1000,1,No,No,Yes,Yes,8.0
+2020,25-34,0,26-100,0,No,Yes,Yes,No,2.0
+2020,25-34,0,26-100,0,No,Yes,Yes,No,1.0
+2020,45-54,0,Más de 1000,0,No,No,Yes,No,7.0
+2020,18-24,0,Más de 1000,0,I don't know,No,Yes,No,4.0
+2020,18-24,0,1-5,1,Yes,Yes,Yes,I don't know,7.0
+2020,45-54,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2020,18-24,0,26-100,1,I don't know,No,No,Yes,9.0
+2020,25-34,0,Más de 1000,1,Yes,Yes,Yes,I don't know,4.0
+2020,18-24,0,Más de 1000,0,I don't know,Yes,Yes,Yes,5.0
+2020,25-34,0,100-500,1,I don't know,No,Yes,Yes,2.0
+2020,25-34,0,Más de 1000,0,I don't know,No,Yes,Yes,5.0
+2020,35-44,0,26-100,1,Yes,Yes,Yes,Yes,3.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,No,7.0
+2020,25-34,0,Más de 1000,0,No,No,Yes,I don't know,7.0
+2020,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,9.0
+2020,18-24,0,500-1000,0,I don't know,No,No,I don't know,5.0
+2020,35-44,0,26-100,1,Yes,Yes,Yes,Yes,4.0
+2020,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,3.0
+2020,45-54,0,Más de 1000,0,No,No,Yes,No,2.0
+2020,18-24,0,26-100,0,No,Yes,Yes,Yes,7.0
+2020,25-34,0,100-500,1,Yes,Yes,Yes,I don't know,5.0
+2020,35-44,0,500-1000,1,Yes,No,Yes,Yes,5.0
+2020,35-44,0,500-1000,0,No,Yes,Yes,Not eligible for coverage / NA,8.0
+2021,25-34,0,26-100,0,I don't know,Yes,Yes,I don't know,1.0
+2021,35-44,0,500-1000,0,No,Yes,Yes,Yes,9.0
+2021,35-44,0,100-500,0,No,Yes,Yes,Yes,5.0
+2021,18-24,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2021,35-44,0,Más de 1000,1,No,No,Yes,Yes,10.0
+2021,25-34,0,6-25,0,No,Yes,Yes,No,1.0
+2021,25-34,0,Más de 1000,0,No,Yes,Yes,No,5.0
+2021,18-24,0,Más de 1000,0,I don't know,No,Yes,Yes,6.0
+2021,18-24,0,Más de 1000,0,No,Yes,Yes,No,6.0
+2021,25-34,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2021,25-34,0,Más de 1000,1,No,No,No,Yes,6.0
+2021,25-34,0,26-100,0,No,Yes,Yes,No,5.0
+2021,35-44,0,26-100,0,No,No,No,No,2.0
+2021,25-34,0,100-500,0,No,Yes,No,No,3.0
+2021,25-34,0,100-500,0,Yes,Yes,Yes,No,0.0
+2021,18-24,0,26-100,0,No,Yes,Yes,Yes,7.0
+2021,25-34,0,100-500,0,No,No,Yes,I don't know,5.0
+2021,18-24,0,26-100,0,No,Yes,Yes,No,5.0
+2021,25-34,0,26-100,0,No,Yes,Yes,I don't know,5.0
+2021,25-34,0,6-25,0,No,No,Yes,I don't know,6.0
+2021,25-34,0,500-1000,0,No,Yes,Yes,Not eligible for coverage / NA,3.0
+2021,18-24,0,1-5,0,No,Yes,Yes,No,6.0
+2021,25-34,0,Más de 1000,0,No,No,Yes,I don't know,8.0
+2021,25-34,0,Más de 1000,1,Yes,No,Yes,I don't know,10.0
+2021,18-24,0,Más de 1000,0,No,Yes,Yes,Yes,5.0
+2021,45-54,0,26-100,1,Yes,Yes,Yes,Yes,3.0
+2021,25-34,0,Más de 1000,0,No,Yes,Yes,I don't know,5.0
+2021,18-24,0,Más de 1000,1,No,Yes,Yes,I don't know,6.0
+2021,35-44,0,500-1000,1,Yes,No,Yes,Yes,5.0
+2021,35-44,0,100-500,1,Yes,Yes,Yes,Yes,9.0
+2021,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,45-54,0,100-500,1,Yes,No,Yes,Yes,1.0
+2021,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,8.0
+2021,18-24,0,100-500,0,No,No,No,I don't know,4.0
+2021,,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,25-34,0,6-25,0,No,No,Yes,Yes,8.0
+2021,35-44,0,Más de 1000,1,Yes,No,Yes,Yes,4.0
+2021,45-54,0,1-5,1,No,Yes,Yes,No,7.0
+2021,,0,1-5,1,Yes,No,Yes,Yes,1.0
+2021,35-44,0,Más de 1000,1,I don't know,No,Yes,Yes,5.0
+2021,55+,0,26-100,0,I don't know,Yes,Yes,I don't know,4.0
+2021,25-34,0,100-500,1,I don't know,Yes,Yes,No,4.0
+2021,25-34,0,Más de 1000,1,Yes,Yes,Yes,No,5.0
+2021,18-24,0,6-25,1,Yes,No,No,Yes,7.0
+2021,25-34,0,500-1000,1,I don't know,No,Yes,Yes,6.0
+2021,18-24,0,100-500,0,I don't know,Yes,Yes,I don't know,5.0
+2021,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,25-34,0,500-1000,1,I don't know,No,Yes,No,9.0
+2021,25-34,0,100-500,1,No,No,Yes,Yes,10.0
+2021,25-34,0,Más de 1000,0,No,No,Yes,Yes,9.0
+2021,25-34,0,Más de 1000,1,Yes,Yes,Yes,I don't know,7.0
+2021,35-44,0,26-100,1,I don't know,Yes,Yes,No,6.0
+2021,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,7.0
+2021,25-34,0,500-1000,0,Yes,Yes,Yes,I don't know,1.0
+2021,25-34,0,6-25,0,Yes,Yes,Yes,No,9.0
+2021,25-34,0,100-500,1,No,Yes,Yes,Yes,3.0
+2021,35-44,0,100-500,1,No,Yes,Yes,No,9.0
+2021,18-24,0,100-500,0,No,Yes,Yes,Yes,5.0
+2021,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,2.0
+2021,35-44,0,Más de 1000,0,No,Yes,Yes,No,5.0
+2021,35-44,0,Más de 1000,1,Yes,No,Yes,Yes,7.0
+2021,25-34,0,6-25,1,Yes,Yes,Yes,I don't know,2.0
+2021,25-34,0,Más de 1000,1,Yes,No,Yes,Yes,7.0
+2021,35-44,0,26-100,1,Yes,Yes,Yes,Not eligible for coverage / NA,5.0
+2021,18-24,0,6-25,1,No,Yes,No,I don't know,1.0
+2021,55+,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,25-34,0,Más de 1000,0,I don't know,No,Yes,No,7.0
+2021,25-34,0,500-1000,0,Yes,No,Yes,Yes,8.0
+2021,35-44,0,Más de 1000,1,I don't know,No,Yes,Yes,5.0
+2021,18-24,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2021,18-24,0,100-500,1,Yes,Yes,Yes,No,0.0
+2021,18-24,0,26-100,1,I don't know,No,No,Yes,9.0
+2021,18-24,0,Más de 1000,0,No,Yes,Yes,Yes,5.0
+2021,25-34,0,Más de 1000,0,No,Yes,Yes,No,4.0
+2021,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,25-34,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2021,18-24,0,Más de 1000,1,No,Yes,Yes,Yes,7.0
+2021,45-54,0,Más de 1000,1,Yes,Yes,Yes,Yes,8.0
+2021,18-24,0,100-500,0,No,No,Yes,I don't know,4.0
+2021,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2021,25-34,0,1-5,0,No,No,Yes,No,10.0
+2021,35-44,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2021,35-44,0,Más de 1000,0,No,Yes,Yes,Yes,8.0
+2021,25-34,0,Más de 1000,0,No,Yes,No,Yes,7.0
+2021,35-44,0,Más de 1000,1,Yes,Yes,No,Yes,6.0
+2021,35-44,0,26-100,1,I don't know,Yes,Yes,Yes,3.0
+2021,18-24,0,26-100,1,I don't know,No,Yes,Yes,1.0
+2021,18-24,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2021,25-34,0,6-25,1,No,No,Yes,I don't know,9.0
+2021,25-34,0,6-25,0,No,Yes,Yes,No,0.0
+2021,35-44,0,26-100,1,Yes,Yes,Yes,Not eligible for coverage / NA,0.0
+2021,18-24,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2021,45-54,0,100-500,0,Yes,No,Yes,No,3.0
+2021,18-24,0,Más de 1000,0,No,Yes,Yes,No,5.0
+2021,18-24,0,26-100,0,No,Yes,Yes,No,7.0
+2021,45-54,0,Más de 1000,1,Yes,No,Yes,Yes,6.0
+2021,18-24,0,Más de 1000,0,No,Yes,Yes,I don't know,8.0
+2021,35-44,0,100-500,1,Yes,Yes,Yes,Yes,3.0
+2021,25-34,0,26-100,1,No,No,No,Yes,5.0
+2021,18-24,0,Más de 1000,1,Yes,Yes,Yes,Yes,9.0
+2021,25-34,0,100-500,1,Yes,Yes,Yes,Yes,5.0
+2021,25-34,0,500-1000,1,I don't know,Yes,Yes,I don't know,1.0
+2021,25-34,0,500-1000,1,I don't know,Yes,Yes,I don't know,4.0
+2021,45-54,0,Más de 1000,1,Yes,Yes,No,Yes,8.0
+2021,25-34,0,Más de 1000,1,Yes,Yes,No,Yes,2.0
+2021,25-34,0,Más de 1000,1,Yes,Yes,Yes,I don't know,7.0
+2021,18-24,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2021,35-44,0,Más de 1000,1,I don't know,Yes,Yes,Yes,5.0
+2021,25-34,0,Más de 1000,1,Yes,Yes,No,Yes,8.0
+2021,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,6.0
+2021,35-44,0,100-500,0,Yes,Yes,Yes,No,3.0
+2021,35-44,0,26-100,0,No,Yes,No,Yes,6.0
+2021,18-24,0,Más de 1000,0,No,Yes,Yes,I don't know,8.0
+2021,45-54,0,100-500,0,Yes,Yes,Yes,I don't know,6.0
+2021,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,4.0
+2021,25-34,0,Más de 1000,0,Yes,No,Yes,I don't know,5.0
+2021,45-54,0,26-100,0,Yes,No,Yes,I don't know,0.0
+2021,25-34,0,100-500,1,Yes,No,Yes,Yes,10.0
+2021,18-24,0,Más de 1000,0,Yes,No,No,I don't know,6.0
+2021,25-34,0,6-25,0,No,Yes,Yes,No,9.0
+2021,35-44,0,Más de 1000,0,Yes,Yes,Yes,No,6.0
+2021,18-24,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,35-44,0,Más de 1000,1,I don't know,No,Yes,Yes,4.0
+2021,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,45-54,0,6-25,0,No,Yes,Yes,Yes,9.0
+2021,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2021,25-34,0,26-100,1,I don't know,Yes,Yes,No,1.0
+2021,45-54,0,100-500,0,Yes,Yes,Yes,No,5.0
+2021,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,25-34,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2021,35-44,0,26-100,1,No,Yes,Yes,I don't know,5.0
+2022,18-24,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2022,35-44,0,26-100,1,Yes,Yes,Yes,I don't know,5.0
+2022,35-44,0,26-100,1,Yes,Yes,Yes,No,4.0
+2022,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,3.0
+2022,25-34,0,26-100,1,Yes,Yes,Yes,Yes,8.0
+2022,25-34,0,26-100,1,Yes,Yes,Yes,No,0.0
+2022,25-34,0,26-100,0,No,Yes,Yes,I don't know,4.0
+2022,45-54,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2022,25-34,0,100-500,1,No,Yes,No,Yes,8.0
+2022,35-44,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2022,18-24,0,26-100,1,Yes,Yes,Yes,Yes,8.0
+2022,25-34,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2022,25-34,0,26-100,1,I don't know,Yes,Yes,Yes,8.0
+2022,45-54,0,Más de 1000,1,I don't know,No,Yes,Yes,4.0
+2022,25-34,0,500-1000,1,Yes,Yes,Yes,Yes,5.0
+2022,35-44,0,26-100,1,I don't know,Yes,Yes,Yes,6.0
+2022,45-54,0,100-500,1,No,No,Yes,No,2.0
+2022,18-24,0,100-500,1,I don't know,No,Yes,Yes,7.0
+2022,25-34,0,100-500,1,Yes,Yes,Yes,Yes,5.0
+2022,18-24,0,26-100,0,I don't know,No,Yes,No,6.0
+2022,35-44,0,Más de 1000,1,No,No,No,Yes,8.0
+2022,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,25-34,0,100-500,0,I don't know,Yes,No,Yes,5.0
+2022,45-54,0,Más de 1000,1,Yes,Yes,Yes,I don't know,1.0
+2022,35-44,0,Más de 1000,0,I don't know,Yes,Yes,Yes,1.0
+2022,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,5.0
+2022,18-24,0,26-100,0,No,Yes,No,No,8.0
+2022,25-34,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2022,25-34,0,Más de 1000,1,No,Yes,Yes,Yes,9.0
+2022,18-24,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2022,25-34,0,500-1000,1,I don't know,No,Yes,Not eligible for coverage / NA,7.0
+2022,45-54,0,Más de 1000,1,Yes,Yes,Yes,Yes,7.0
+2022,25-34,0,500-1000,0,I don't know,Yes,Yes,I don't know,10.0
+2022,35-44,0,100-500,0,No,Yes,Yes,No,3.0
+2022,45-54,0,Más de 1000,1,Yes,Yes,Yes,Yes,10.0
+2022,18-24,0,100-500,0,No,Yes,Yes,Yes,9.0
+2022,25-34,0,Más de 1000,1,Yes,No,Yes,I don't know,0.0
+2022,25-34,0,26-100,1,I don't know,Yes,Yes,Yes,4.0
+2022,25-34,0,Más de 1000,1,I don't know,Yes,Yes,Yes,6.0
+2022,,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2022,45-54,0,26-100,0,No,Yes,Yes,Yes,4.0
+2022,18-24,0,1-5,0,No,Yes,Yes,Not eligible for coverage / NA,5.0
+2022,35-44,0,6-25,0,No,Yes,Yes,No,5.0
+2022,45-54,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2022,35-44,0,26-100,1,Yes,No,Yes,No,8.0
+2022,55+,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2022,35-44,0,100-500,0,No,No,Yes,No,3.0
+2022,35-44,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2022,45-54,0,Más de 1000,1,Yes,No,Yes,Yes,3.0
+2022,45-54,0,26-100,0,No,Yes,Yes,No,5.0
+2022,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2022,25-34,0,6-25,0,I don't know,No,Yes,No,0.0
+2022,25-34,0,26-100,0,No,Yes,Yes,Yes,6.0
+2022,25-34,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2022,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2022,18-24,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2022,45-54,0,Más de 1000,1,Yes,No,Yes,Yes,5.0
+2022,25-34,0,100-500,1,No,Yes,Yes,Yes,5.0
+2022,35-44,0,26-100,0,No,No,Yes,No,4.0
+2022,45-54,0,Más de 1000,1,Yes,No,Yes,Yes,7.0
+2022,35-44,0,Más de 1000,0,No,No,Yes,No,10.0
+2022,25-34,0,6-25,0,No,No,Yes,I don't know,4.0
+2022,35-44,1,No aplica,1,No,No aplica,No aplica,No aplica,
+2022,45-54,0,100-500,0,I don't know,Yes,Yes,Yes,6.0
+2022,25-34,0,500-1000,0,No,No,Yes,No,3.0
+2022,18-24,0,Más de 1000,0,No,Yes,Yes,Not eligible for coverage / NA,8.0
+2022,55+,0,500-1000,1,Yes,Yes,No,Yes,7.0
+2022,45-54,0,6-25,0,No,No,Yes,Yes,6.0
+2022,55+,0,Más de 1000,0,Yes,Yes,Yes,Yes,5.0
+2022,45-54,0,1-5,0,I don't know,Yes,Yes,Not eligible for coverage / NA,5.0
+2022,55+,0,Más de 1000,1,No,Yes,Yes,Yes,7.0
+2022,35-44,0,500-1000,0,No,No,Yes,I don't know,8.0
+2022,35-44,0,6-25,0,Yes,Yes,Yes,I don't know,7.0
+2022,45-54,0,Más de 1000,0,Yes,No,Yes,Yes,8.0
+2022,18-24,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,35-44,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2022,25-34,0,Más de 1000,0,I don't know,Yes,Yes,Yes,9.0
+2022,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,45-54,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2022,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,35-44,0,100-500,0,I don't know,Yes,Yes,Yes,7.0
+2022,55+,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,35-44,0,26-100,0,No,Yes,Yes,No,5.0
+2022,35-44,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2022,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,35-44,0,100-500,1,Yes,No,Yes,Yes,0.0
+2022,25-34,0,Más de 1000,0,No,Yes,Yes,Yes,9.0
+2022,45-54,0,Más de 1000,1,Yes,No,Yes,Yes,7.0
+2022,25-34,0,26-100,1,Yes,No,Yes,Yes,5.0
+2022,35-44,0,6-25,0,No,Yes,Yes,No,3.0
+2022,55+,0,500-1000,0,No,Yes,Yes,Yes,8.0
+2022,55+,0,26-100,0,No,Yes,Yes,No,5.0
+2022,35-44,0,6-25,0,No,No,Yes,I don't know,5.0
+2022,35-44,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2022,55+,1,No aplica,1,I don't know,No aplica,No aplica,No aplica,
+2022,45-54,0,26-100,0,No,No,Yes,Yes,10.0
+2022,35-44,0,500-1000,1,I don't know,No,Yes,I don't know,4.0
+2022,35-44,0,26-100,0,No,No,Yes,No,6.0
+2022,25-34,0,100-500,0,No,Yes,Yes,No,2.0
+2022,45-54,0,500-1000,1,I don't know,Yes,Yes,No,2.0
+2022,35-44,0,Más de 1000,0,No,Yes,Yes,No,3.0
+2022,18-24,0,26-100,0,No,Yes,Yes,Yes,5.0
+2022,35-44,0,6-25,0,Yes,Yes,Yes,Yes,0.0
+2022,25-34,0,Más de 1000,1,Yes,Yes,No,Yes,7.0
+2022,35-44,0,100-500,1,No,No,Yes,I don't know,1.0
+2022,35-44,0,100-500,0,No,Yes,Yes,I don't know,10.0
+2022,25-34,0,26-100,1,No,Yes,Yes,I don't know,5.0
+2022,55+,0,100-500,1,I don't know,Yes,Yes,Yes,8.0
+2022,35-44,0,6-25,1,No,Yes,Yes,Yes,10.0
+2022,25-34,0,100-500,0,No,No,Yes,Yes,5.0
+2022,55+,0,26-100,0,I don't know,No,Yes,Yes,8.0
+2022,55+,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,55+,0,100-500,0,No,No,Yes,Yes,6.0
+2022,55+,0,1-5,0,No,Yes,Yes,No,4.0
+2022,45-54,0,100-500,0,No,Yes,Yes,No,2.0
+2022,35-44,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2022,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,35-44,0,26-100,1,Yes,Yes,Yes,I don't know,2.0
+2022,25-34,0,100-500,1,I don't know,No,Yes,Yes,3.0
+2022,35-44,0,Más de 1000,0,No,No,Yes,No,5.0
+2022,45-54,0,Más de 1000,1,Yes,No,Yes,No,5.0
+2022,45-54,0,6-25,1,No,Yes,Yes,Not eligible for coverage / NA,5.0
+2022,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,25-34,0,100-500,1,Yes,Yes,Yes,Yes,7.0
+2022,35-44,0,6-25,1,No,Yes,Yes,Yes,6.0
+2022,35-44,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2022,35-44,1,No aplica,0,I don't know,No aplica,No aplica,No aplica,
+2022,45-54,0,100-500,0,Yes,No,Yes,I don't know,3.0
+2022,35-44,0,6-25,1,No,Yes,Yes,No,8.0
+2022,35-44,0,Más de 1000,0,No,No,Yes,I don't know,7.0
+2022,35-44,0,26-100,0,No,Yes,Yes,No,5.0
+2022,25-34,0,6-25,1,No,Yes,Yes,Yes,5.0
+2022,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,35-44,0,26-100,0,No,Yes,Yes,Yes,8.0
+2022,35-44,0,26-100,1,Yes,Yes,Yes,Yes,10.0
+2022,55+,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,45-54,0,500-1000,1,I don't know,Yes,Yes,I don't know,9.0
+2022,35-44,0,100-500,1,Yes,No,Yes,Yes,7.0
+2022,55+,0,Más de 1000,0,No,Yes,Yes,Yes,7.0
+2022,45-54,0,6-25,1,No,Yes,Yes,Yes,8.0
+2022,45-54,0,26-100,0,No,No,Yes,I don't know,1.0
+2022,25-34,0,26-100,1,Yes,Yes,Yes,Yes,10.0
+2022,55+,0,100-500,0,No,No,Yes,I don't know,5.0
+2022,35-44,0,Más de 1000,1,No,No,Yes,Yes,3.0
+2022,35-44,0,500-1000,0,No,Yes,Yes,I don't know,2.0
+2022,55+,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,45-54,0,26-100,0,No,Yes,Yes,Yes,7.0
+2022,45-54,0,6-25,0,No,No,Yes,I don't know,7.0
+2022,25-34,0,26-100,0,I don't know,Yes,Yes,No,5.0
+2022,55+,0,6-25,0,No,Yes,Yes,Yes,5.0
+2022,18-24,0,26-100,0,No,Yes,Yes,Yes,6.0
+2022,45-54,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,25-34,0,26-100,1,No,Yes,Yes,Yes,10.0
+2022,55+,0,6-25,1,No,Yes,Yes,Yes,10.0
+2022,25-34,1,No aplica,1,Yes,No aplica,No aplica,No aplica,
+2022,35-44,1,No aplica,0,No,No aplica,No aplica,No aplica,
+2022,35-44,0,100-500,0,No,Yes,Yes,Yes,10.0
+2022,35-44,0,Más de 1000,1,Yes,Yes,Yes,Yes,7.0
+2022,25-34,0,Más de 1000,1,No,Yes,Yes,I don't know,9.0
+2022,35-44,0,26-100,0,No,Yes,Yes,Yes,8.0
+2022,18-24,0,26-100,1,Yes,Yes,Yes,I don't know,1.0
+2022,18-24,1,No aplica,0,Yes,No aplica,No aplica,No aplica,
+2022,25-34,0,6-25,1,No,Yes,Yes,No,1.0

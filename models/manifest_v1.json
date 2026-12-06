@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "seed": 42,
+  "fuentes_kaggle": {
+    "2019": "osmihelp/osmi-mental-health-in-tech-survey-2019",
+    "2020": "osmihelp/osmi-2020-mental-health-in-tech-survey-results",
+    "2021": "osmihelp/osmh-2021-mental-health-in-tech-survey-results",
+    "2022": "osmihelp/osmh-mental-health-in-tech-survey-2022"
+  },
+  "dataset_modelo": {
+    "filas": 827,
+    "columnas": 10
+  },
+  "train": 578,
+  "validation": 124,
+  "test": 125,
+  "particion": {
+    "proporciones": "70/15/15",
+    "metodo": "train_test_split en dos pasos",
+    "estratificacion": "anio + objetivo",
+    "random_state": 42
+  },
+  "validacion_cruzada": {
+    "metodo": "StratifiedKFold",
+    "pliegues": 5,
+    "estrato": "anio+objetivo",
+    "archivo": "03_train_folds_v1.csv"
+  },
+  "preprocesador": {
+    "numericas": [
+      "employer_mh_importance"
+    ],
+    "categoricas": [
+      "grupo_edad",
+      "es_independiente",
+      "company_size",
+      "family_history",
+      "tech_company",
+      "tech_role",
+      "mental_health_benefits"
+    ],
+    "imputacion_numerica": "mediana (Train)",
+    "add_indicator": false,
+    "imputacion_categorica": "No informado",
+    "codificacion": "OneHot(handle_unknown=ignore)",
+    "escalado": "StandardScaler (solo numéricas)",
+    "atributos_resultantes": 30
+  },
+  "variables_entrada": [
+    "grupo_edad",
+    "es_independiente",
+    "company_size",
+    "family_history",
+    "tech_company",
+    "tech_role",
+    "mental_health_benefits",
+    "employer_mh_importance"
+  ],
+  "target": "objetivo",
+  "entorno": {
+    "python": "3.13.18",
+    "plataforma": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3"
+  },
+  "sha256": {
+    "00_integrado_crudo.csv": "a4f065c0e524ddd0394ccb3c5bae7f9371e06ce057ef22928a7ac8f856b60e38",
+    "01_limpio_estandarizado.csv": "1c553feaf57057fd8cbf227ba22a2f91bb1590e59fedaa0c74db41b99702ae4e",
+    "01_log_limpieza.json": "3aa7d11a7db43bcdb96ae3487e91d21632430edb2593f5490e530a3889dbcf90",
+    "01_nulos_restantes.csv": "46eeea57557b29e4bbaedd1591156dadc37ffdcc9b34b841589bb2b23b894cd7",
+    "02_dataset_modelo_v1.csv": "54672a05a66daba43b094a792390e16012355f0a610f7da5e8ddb4900d6bfe42",
+    "02_seleccion_atributos.csv": "f79f514b75945bd3b5145e7b0b7eaa53cbf7565dff0fb25b77d09161c4fbe476",
+    "03_train_folds_v1.csv": "a16e731b9fb2a92728a6e00f480b56c3b1bd59e4a1fcd36fd9d0de43f8822221",
+    "03_train_v1.csv": "a71084259e2bbe41bac2289d38620c96fa46870021b12a65847e7657adaa6a92",
+    "04_validation_v1.csv": "a974b5d696c14acc848785ae82243659f2a7939affdf9648cb1e6fb08ac8d5e4",
+    "05_test_v1.csv": "e3952401fc7e3d78d1564768b74ebf727072da0897ae1373c398c1df11288927",
+    "06_test_transformado_v1.csv": "cef09e7a6807029a9c13fdf9ab7ec86269d8697eb26f8bb23761c6bea7ed136a",
+    "06_train_transformado_v1.csv": "4f12ea89561cec7744b830777a2a832a7a5ef6707e88a055396dd887a86cbd5a",
+    "06_validation_transformado_v1.csv": "ef0e23ffba63383a86890e4fce36a1593aa5828dd3fcc7277fc0f6928f3febf8",
+    "log_fase3_final.json": "ca84cfb496bb42a59c04b7114214879e4463f00a75b302d0e114bc87f31292bb",
+    "preprocessor_v1.joblib": "8a28579f6f007348e03d26e0607a766f444302911e66581af5c1bbe314cd1d6e",
+    "requirements_fase3.txt": "01a0cd798d123675a6cd57b59fb610d04f43928561962cd237f574d87c07a038"
+  }
+}

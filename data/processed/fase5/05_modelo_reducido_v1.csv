@@ -1,0 +1,5 @@
+variables,AUC CV (Train),AUC Validation
+Las 8 variables (modelo final),0.7725601037662203,0.754440961337513
+2 variables: family_history + mental_health_benefits,0.7783013334298905,0.7505224660397073
+1 variable: family_history,0.746355441650833,0.7200888192267503
+Sin family_history (las otras 7),0.635296039765186,0.6415882967607106

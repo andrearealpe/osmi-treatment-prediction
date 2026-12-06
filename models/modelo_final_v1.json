@@ -1,0 +1,28 @@
+{
+  "modelo": "Regresión logística L2",
+  "hiperparametros": {
+    "C": 0.03
+  },
+  "conjunto_variables": "A",
+  "variables_numericas": [
+    "employer_mh_importance"
+  ],
+  "variables_categoricas": [
+    "grupo_edad",
+    "es_independiente",
+    "company_size",
+    "family_history",
+    "tech_company",
+    "tech_role",
+    "mental_health_benefits"
+  ],
+  "objetivo": "objetivo (1 = buscó tratamiento profesional)",
+  "seed": 42,
+  "entrenado_con": "Train (578 filas)",
+  "versiones": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3"
+  }
+}

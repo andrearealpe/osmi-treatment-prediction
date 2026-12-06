@@ -1,0 +1,5 @@
+# Para ejecutar los notebooks (02 a 05). Incluye lo de la aplicación.
+-r requirements.txt
+jupyter
+kagglehub    # notebooks 02 y 03: descarga de los datos originales de OSMI
+gdown        # notebook 04: descarga alternativa de los datos de la Fase 3 si no están en el repositorio

@@ -1,0 +1,10 @@
+# Dependencias de la aplicación Streamlit.
+# Versiones iguales a las del entorno donde se entrenó el modelo (ver models/manifest_v1.json y models/modelo_final_v1.json):
+# el pipeline se guardó con joblib y scikit-learn exige la misma versión para cargarlo sin errores.
+streamlit>=1.39
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.1.3
+scipy==1.16.3
+joblib>=1.4
+matplotlib>=3.8

@@ -16,7 +16,7 @@ notebooks/   02_comprension_datos, 03_preparacion_datos, 04_modelado, 05_evaluac
 data/        processed/fase3, fase4, fase5: salidas de cada fase (ver data/README.md)
 models/      modelo_final_v1.joblib (pipeline completo), su ficha .json y el manifiesto de la Fase 3
 reports/     reporte final y figuras
-app.py, pages/, src/    aplicación Streamlit
+app.py, pages/, src/, tests/    aplicación Streamlit y sus pruebas
 ```
 
 Por qué está ordenado así y qué decisiones se tomaron: [`docs/ORGANIZACION.md`](docs/ORGANIZACION.md).
@@ -38,6 +38,29 @@ Ejecutar en orden `04_modelado.ipynb` y `05_evaluacion.ipynb` (*Restart & Run al
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+Cuatro páginas: **Inicio** (resultado y alcance), **Hallazgos** (métricas y gráficos de la Fase 5), **Predicción** (formulario con las 8 variables y probabilidad estimada, con las variables que más pesaron) y **Acerca del proyecto**. Las respuestas del formulario no se guardan.
+
+Estructura del código:
+
+```
+app.py        configuración, estilo y navegación
+pages/        una página por archivo (solo interfaz)
+src/          back sin dependencia de Streamlit: modelo.py (carga, validación, predicción),
+              resultados.py (lee los CSV de la Fase 5), graficos.py, config.py, estilos.py;
+              recursos.py es la única capa que usa la caché de Streamlit
+tests/        pruebas del back y de la interfaz
+.streamlit/   tema azul y rojo
+```
+
+Pruebas (48):
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+Comprueban, entre otras cosas, que las opciones del formulario coinciden con las categorías con las que se entrenó el modelo, que las entradas inválidas se rechazan, que el modelo guardado reproduce el AUC de Validation (0,754) y que las páginas cargan y responden.
 
 ## Aviso
 

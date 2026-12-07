@@ -1,0 +1,14 @@
+# Tema azul y rojo del proyecto (mismos colores que las diapositivas).
+[theme]
+base = "light"
+primaryColor = "#1F497D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF2F7"
+textColor = "#25363A"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

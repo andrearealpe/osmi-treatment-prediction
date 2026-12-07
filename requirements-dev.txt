@@ -1,5 +1,6 @@
-# Para ejecutar los notebooks (02 a 05). Incluye lo de la aplicación.
+# Para ejecutar los notebooks (02 a 05) y las pruebas. Incluye lo de la aplicación.
 -r requirements.txt
 jupyter
+pytest       # pruebas del back y de la interfaz (carpeta tests/)
 kagglehub    # notebooks 02 y 03: descarga de los datos originales de OSMI
 gdown        # notebook 04: descarga alternativa de los datos de la Fase 3 si no están en el repositorio

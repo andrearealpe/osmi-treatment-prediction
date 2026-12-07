@@ -1,7 +1,8 @@
 # Dependencias de la aplicación Streamlit.
 # Versiones iguales a las del entorno donde se entrenó el modelo (ver models/manifest_v1.json y models/modelo_final_v1.json):
 # el pipeline se guardó con joblib y scikit-learn exige la misma versión para cargarlo sin errores.
-streamlit>=1.39
+# streamlit >= 1.60: la app usa width="stretch" (se probó con 1.68).
+streamlit>=1.60
 scikit-learn==1.6.1
 pandas==2.2.3
 numpy==2.1.3

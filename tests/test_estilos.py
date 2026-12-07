@@ -1,6 +1,6 @@
 """Pruebas de las plantillas HTML."""
 
-from src import config, estilos
+from osmi_app import config, estilos
 
 
 def test_los_logos_existen():

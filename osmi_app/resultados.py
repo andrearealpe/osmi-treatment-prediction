@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src import config
+from osmi_app import config
 
 _ARCHIVOS = {
     "metricas": "05_metricas_v1.csv",

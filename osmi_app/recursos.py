@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import streamlit as st
 
-from src import modelo, resultados
+from osmi_app import modelo, resultados
 
 
 @st.cache_resource(show_spinner="Cargando el modelo...")

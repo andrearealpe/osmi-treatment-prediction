@@ -16,7 +16,7 @@ notebooks/   02_comprension_datos, 03_preparacion_datos, 04_modelado, 05_evaluac
 data/        processed/fase3, fase4, fase5: salidas de cada fase (ver data/README.md)
 models/      modelo_final_v1.joblib (pipeline completo), su ficha .json y el manifiesto de la Fase 3
 reports/     reporte final y figuras
-app.py, pages/, src/, tests/    aplicación Streamlit y sus pruebas
+app.py, pages/, osmi_app/, tests/    aplicación Streamlit y sus pruebas
 ```
 
 Por qué está ordenado así y qué decisiones se tomaron: [`docs/ORGANIZACION.md`](docs/ORGANIZACION.md).
@@ -46,7 +46,7 @@ Estructura del código:
 ```
 app.py        configuración, estilo y navegación
 pages/        una página por archivo (solo interfaz)
-src/          back sin dependencia de Streamlit: modelo.py (carga, validación, predicción),
+osmi_app/    back sin dependencia de Streamlit: modelo.py (carga, validación, predicción),
               resultados.py (lee los CSV de la Fase 5), graficos.py, config.py, estilos.py;
               recursos.py es la única capa que usa la caché de Streamlit
 tests/        pruebas del back y de la interfaz

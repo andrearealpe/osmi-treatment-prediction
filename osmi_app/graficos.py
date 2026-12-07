@@ -1,6 +1,6 @@
 """Figuras de la página Hallazgos, con la paleta azul y rojo del proyecto.
 
-Cada función recibe un DataFrame (ver src/resultados.py) y devuelve una
+Cada función recibe un DataFrame (ver osmi_app/resultados.py) y devuelve una
 `matplotlib.figure.Figure`; la página decide dónde dibujarla. No se usa pyplot
 global para no compartir estado entre sesiones de usuarios.
 """
@@ -12,7 +12,7 @@ import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.figure import Figure
 
-from src import config
+from osmi_app import config
 
 _FUENTE = {"family": "DejaVu Sans", "size": 10}
 

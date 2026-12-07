@@ -2,7 +2,7 @@
 
 import streamlit as st
 
-from src import config, estilos, graficos, modelo, recursos
+from osmi_app import config, estilos, graficos, modelo, recursos
 
 st.markdown(
     estilos.cabecera(

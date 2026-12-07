@@ -8,7 +8,7 @@ import pytest
 from sklearn.metrics import roc_auc_score
 from sklearn.pipeline import Pipeline
 
-from src import config, modelo, resultados
+from osmi_app import config, modelo, resultados
 
 ENTRADA_BASE = {
     "grupo_edad": "25-34",

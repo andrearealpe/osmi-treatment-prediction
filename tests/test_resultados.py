@@ -2,7 +2,7 @@
 
 import pytest
 
-from src import config, graficos, resultados
+from osmi_app import config, graficos, resultados
 
 
 def test_metricas_de_test_coinciden_con_el_informe():

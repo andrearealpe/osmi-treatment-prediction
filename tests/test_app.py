@@ -3,7 +3,7 @@
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from src import config
+from osmi_app import config
 
 TIEMPO = 60
 

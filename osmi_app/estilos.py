@@ -12,7 +12,7 @@ import base64
 from functools import lru_cache
 from html import escape
 
-from src import config
+from osmi_app import config
 
 CSS = f"""
 <style>

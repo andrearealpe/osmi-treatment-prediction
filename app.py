@@ -4,9 +4,15 @@ Define la configuración global, aplica el estilo y arma la navegación lateral.
 Cada página vive en pages/ y se comporta como un script independiente.
 """
 
+import sys
+from pathlib import Path
+
 import streamlit as st
 
-from src import config, estilos
+# Garantiza que la carpeta del proyecto esté en el path, también en Streamlit Cloud.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from osmi_app import config, estilos
 
 st.set_page_config(
     page_title="OSMI · Búsqueda de tratamiento en tecnología",

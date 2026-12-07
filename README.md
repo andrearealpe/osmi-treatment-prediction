@@ -6,6 +6,8 @@ Proyecto CRISP-DM de **Inteligencia de Datos** (Universidad del Cauca, Ingenier�
 
 **Resultado.** Regresión logística L2 (C = 0,03): AUC de 0,799 en Test (IC 95 %: 0,72 a 0,88). La señal se concentra en dos variables, antecedentes familiares y beneficios de salud mental del empleador. Los criterios de la Fase 1 se cumplen con el valor puntual pero sin holgura.
 
+**App desplegada:** https://osmi-tratamiento.streamlit.app/
+
 **Autoras:** Thalía Bernal Epe, Manuela Meneses Erazo, Andrea Realpe Muñoz · **Docente:** Néstor Díaz
 
 ## Estructura

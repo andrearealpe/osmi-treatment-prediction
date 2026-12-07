@@ -1,7 +1,7 @@
 """Punto de entrada de la app. Ejecutar con: streamlit run app.py
 
 Define la configuración global, aplica el estilo y arma la navegación lateral.
-Cada página vive en pages/ y se comporta como un script independiente.
+Cada página vive en vistas/ y se comporta como un script independiente.
 """
 
 import sys
@@ -10,7 +10,8 @@ from pathlib import Path
 import streamlit as st
 
 # Garantiza que la carpeta del proyecto esté en el path, también en Streamlit Cloud.
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+RAIZ = Path(__file__).resolve().parent
+sys.path.insert(0, str(RAIZ))
 
 from osmi_app import config, estilos
 
@@ -24,10 +25,10 @@ st.logo(str(config.LOGOS_PATH), size="large")
 
 navegacion = st.navigation(
     [
-        st.Page("pages/inicio.py", title="Inicio", icon=":material/home:", default=True),
-        st.Page("pages/hallazgos.py", title="Hallazgos", icon=":material/insights:"),
-        st.Page("pages/prediccion.py", title="Predicción", icon=":material/query_stats:"),
-        st.Page("pages/acerca.py", title="Acerca del proyecto", icon=":material/info:"),
+        st.Page(str(RAIZ / "vistas" / "inicio.py"), title="Inicio", icon=":material/home:", default=True),
+        st.Page(str(RAIZ / "vistas" / "hallazgos.py"), title="Hallazgos", icon=":material/insights:"),
+        st.Page(str(RAIZ / "vistas" / "prediccion.py"), title="Predicción", icon=":material/query_stats:"),
+        st.Page(str(RAIZ / "vistas" / "acerca.py"), title="Acerca del proyecto", icon=":material/info:"),
     ]
 )
 

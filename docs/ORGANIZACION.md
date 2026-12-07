@@ -13,7 +13,7 @@ Cada fase de CRISP-DM tiene su informe, su notebook y sus salidas, y se nombran 
 | 3. Preparación de los datos | `docs/fase3_preparacion_datos/` | `notebooks/03_preparacion_datos.ipynb` | `data/processed/fase3/` |
 | 4. Modelado | `docs/fase4_modelado/` | `notebooks/04_modelado.ipynb` | `data/processed/fase4/`, `models/` |
 | 5. Evaluación | `docs/fase5_evaluacion/` | `notebooks/05_evaluacion.ipynb` | `data/processed/fase5/`, `reports/figures/` |
-| 6. Despliegue | `docs/fase6_despliegue/` | `app.py`, `pages/`, `osmi_app/`, `tests/` | — |
+| 6. Despliegue | `docs/fase6_despliegue/` | `app.py`, `vistas/`, `pages/`, `osmi_app/`, `tests/` | — |
 
 Las salidas de una fase quedan en su propia carpeta porque son la entrada de la siguiente. Así se ve de dónde sale cada archivo y no hay que adivinar qué notebook lo generó.
 
